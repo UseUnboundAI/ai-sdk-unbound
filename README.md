@@ -1,3 +1,5 @@
+[![Unbound AI](https://avatars.githubusercontent.com/u/369492360?s=96)](https://useunbound.ai)
+
 # Unbound AI for the AI SDK
 
 Use Unbound AI chat models in server-side JavaScript or TypeScript. Requires Node 22.12+ and AI SDK 7. This package uses Chat Completions for text, streaming, image inputs on vision models and function calling on models that support tools.

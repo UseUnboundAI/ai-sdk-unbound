@@ -1,6 +1,6 @@
 {
   "name": "unbound-ai-sdk-provider",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Unbound AI chat models and live pricing for the AI SDK",
   "type": "module",
   "author": "Unbound AI",
