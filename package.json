@@ -1,0 +1,42 @@
+{
+  "name": "unbound-ai-sdk-provider",
+  "version": "1.0.0",
+  "description": "Unbound AI chat models and live pricing for the AI SDK",
+  "type": "module",
+  "author": "Unbound AI",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UseUnboundAI/ai-sdk-unbound.git"
+  },
+  "homepage": "https://useunbound.ai/docs/models",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "feed.js",
+    "models.json"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^3.0.105"
+  },
+  "peerDependencies": {
+    "zod": "^4.1.8"
+  },
+  "devDependencies": {
+    "ai": "^7.1.5"
+  }
+}
