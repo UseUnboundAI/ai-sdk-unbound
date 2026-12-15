@@ -4,10 +4,10 @@
 
 Use Unbound AI chat models in server-side JavaScript or TypeScript. Requires Node 22.12+ and AI SDK 7. This package uses Chat Completions for text, streaming, image inputs on vision models and function calling on models that support tools.
 
-## Install from GitHub
+## Install
 
 ```sh
-npm install ai@7 zod@4 github:UseUnboundAI/ai-sdk-unbound
+npm install ai@7 zod@4 unbound-ai-sdk-provider
 ```
 
 [Create a key](https://useunbound.ai/settings/api/keys) and set `UNBOUND_API_KEY` in your server environment. Never embed it in browser code.
